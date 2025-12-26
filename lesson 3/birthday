@@ -1,0 +1,10 @@
+apple='august 13'
+grape='december 15'
+water='october 20'
+sprite='december 22'
+banana='august 21'
+print("my dads birthday is on",banana)
+print("my moms birthday is on ",apple)
+print("my birthday is on",grape)
+print("my sisters birthday is on",water)
+print("y grandads birthday is on",sprite)
